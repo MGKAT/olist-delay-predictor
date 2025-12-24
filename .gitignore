@@ -1,0 +1,10 @@
+# .gitignore
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+# On ignore les données brutes (souvent trop lourdes pour GitHub)
+data/
+# MAIS on garde le dossier models car on en a besoin pour l'app !
+!models/

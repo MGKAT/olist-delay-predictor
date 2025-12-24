@@ -1,0 +1,113 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.4"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "5865167028f8b020d29b8d464a9c4604",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZXnF",
+      "code_hash": "49896f0863b8b8b6590aee6a1f8c0706",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ZXnF-0' random-id='61a2d255-64a0-7220-cdcb-10f8e166802a'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:&#92;&quot;count&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:96478.0,&#92;&quot;approval_delay&#92;&quot;:96464.0,&#92;&quot;n_items&#92;&quot;:96478.0,&#92;&quot;total_price&#92;&quot;:96478.0,&#92;&quot;total_freight&#92;&quot;:96478.0,&#92;&quot;n_sellers&#92;&quot;:96478.0,&#92;&quot;total_payment_value&#92;&quot;:96477.0,&#92;&quot;max_installments&#92;&quot;:96477.0,&#92;&quot;n_payment_methods&#92;&quot;:96477.0},{&#92;&quot;&#92;&quot;:&#92;&quot;mean&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0.08111693857667032,&#92;&quot;approval_delay&#92;&quot;:10.263549096035828,&#92;&quot;n_items&#92;&quot;:1.1421982213561641,&#92;&quot;total_price&#92;&quot;:137.04158575011922,&#92;&quot;total_freight&#92;&quot;:22.785253011049146,&#92;&quot;n_sellers&#92;&quot;:1.0138995418644665,&#92;&quot;total_payment_value&#92;&quot;:159.8563571628471,&#92;&quot;max_installments&#92;&quot;:2.928024295946184,&#92;&quot;n_payment_methods&#92;&quot;:1.044352539983623},{&#92;&quot;&#92;&quot;:&#92;&quot;std&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0.2730160314719739,&#92;&quot;approval_delay&#92;&quot;:20.5355735964631,&#92;&quot;n_items&#92;&quot;:0.5388036999965159,&#92;&quot;total_price&#92;&quot;:209.0451975259419,&#92;&quot;total_freight&#92;&quot;:21.559197189479356,&#92;&quot;n_sellers&#92;&quot;:0.12353647794108623,&#92;&quot;total_payment_value&#92;&quot;:218.81314428,&#92;&quot;max_installments&#92;&quot;:2.712723453332047,&#92;&quot;n_payment_methods&#92;&quot;:0.36960269985819266},{&#92;&quot;&#92;&quot;:&#92;&quot;min&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0.0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1.0,&#92;&quot;total_price&#92;&quot;:0.85,&#92;&quot;total_freight&#92;&quot;:0.0,&#92;&quot;n_sellers&#92;&quot;:1.0,&#92;&quot;total_payment_value&#92;&quot;:9.59,&#92;&quot;max_installments&#92;&quot;:0.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:&#92;&quot;25%&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0.0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1.0,&#92;&quot;total_price&#92;&quot;:45.9,&#92;&quot;total_freight&#92;&quot;:13.85,&#92;&quot;n_sellers&#92;&quot;:1.0,&#92;&quot;total_payment_value&#92;&quot;:61.88,&#92;&quot;max_installments&#92;&quot;:1.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:&#92;&quot;50%&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0.0,&#92;&quot;approval_delay&#92;&quot;:1.0,&#92;&quot;n_items&#92;&quot;:1.0,&#92;&quot;total_price&#92;&quot;:86.57499999999999,&#92;&quot;total_freight&#92;&quot;:17.17,&#92;&quot;n_sellers&#92;&quot;:1.0,&#92;&quot;total_payment_value&#92;&quot;:105.28,&#92;&quot;max_installments&#92;&quot;:2.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:&#92;&quot;75%&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0.0,&#92;&quot;approval_delay&#92;&quot;:14.0,&#92;&quot;n_items&#92;&quot;:1.0,&#92;&quot;total_price&#92;&quot;:149.9,&#92;&quot;total_freight&#92;&quot;:24.0175,&#92;&quot;n_sellers&#92;&quot;:1.0,&#92;&quot;total_payment_value&#92;&quot;:176.33,&#92;&quot;max_installments&#92;&quot;:4.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:&#92;&quot;max&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:1.0,&#92;&quot;approval_delay&#92;&quot;:741.0,&#92;&quot;n_items&#92;&quot;:21.0,&#92;&quot;total_price&#92;&quot;:13440.0,&#92;&quot;total_freight&#92;&quot;:1794.9600000000005,&#92;&quot;n_sellers&#92;&quot;:5.0,&#92;&quot;total_payment_value&#92;&quot;:13664.08,&#92;&quot;max_installments&#92;&quot;:24.0,&#92;&quot;n_payment_methods&#92;&quot;:26.0}]&quot;' data-total-rows='8' data-total-columns='9' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;target_is_late&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;approval_delay&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;n_items&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;total_price&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;total_freight&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;n_sellers&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;total_payment_value&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;max_installments&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;n_payment_methods&quot;,[&quot;number&quot;,&quot;float64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "cIAo",
+      "code_hash": "cfa1ea372dda1e88f8f20e49823fd81a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='cIAo-0' random-id='49e3aa48-0748-4806-76ee-0ac311fa9fbb'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:&#92;&quot;order_id&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;customer_id&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;order_purchase_timestamp&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;target_is_late&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;approval_delay&#92;&quot;,&#92;&quot;value&#92;&quot;:14},{&#92;&quot;&#92;&quot;:&#92;&quot;n_items&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;total_price&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;total_freight&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;n_sellers&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;total_payment_value&#92;&quot;,&#92;&quot;value&#92;&quot;:1}]&quot;' data-total-rows='12' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;value&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;string&quot;,&quot;object&quot;]]]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MEXu",
+      "code_hash": "58cf540c91971bb083d8a490b7d1015f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "0.0013554305724541426\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "oTgO",
+      "code_hash": "f62052b584ce5441d25c5280d76e1a06",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='oTgO-0' random-id='3786d940-b2d4-0761-6735-823be4a1309e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:0,&#92;&quot;order_id&#92;&quot;:&#92;&quot;84275d513f92f95d3e62865feeaab895&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;3248720a7617d01317ab868c2bb3676a&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2018-01-14 11:32:28&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:56.99,&#92;&quot;total_freight&#92;&quot;:14.15,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:71.14,&#92;&quot;max_installments&#92;&quot;:2.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:1,&#92;&quot;order_id&#92;&quot;:&#92;&quot;845a50530bb296929ceef779acdc52aa&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;f422f3383e4607747264dd6be4408c25&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2018-07-17 17:28:51&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:29.99,&#92;&quot;total_freight&#92;&quot;:22.14,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:52.13,&#92;&quot;max_installments&#92;&quot;:5.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:2,&#92;&quot;order_id&#92;&quot;:&#92;&quot;846ddcf1c6b8e75dc7639b3ba919937c&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;45067e8e59e7901213581b2ca0cee6b7&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2017-10-14 09:31:00&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:88.0,&#92;&quot;total_freight&#92;&quot;:17.87,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:105.87,&#92;&quot;max_installments&#92;&quot;:5.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:3,&#92;&quot;order_id&#92;&quot;:&#92;&quot;848a8ddc7852a84bc58017be865b58f4&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;1b61e763668c00af8338b7dc23732fa7&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2017-10-11 19:12:21&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:95.9,&#92;&quot;total_freight&#92;&quot;:21.16,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:117.06,&#92;&quot;max_installments&#92;&quot;:1.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:4,&#92;&quot;order_id&#92;&quot;:&#92;&quot;84afbd9804406ac220e80881c71fa060&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;4cbd9f8fc1cd7aafe6526711d8890870&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2018-01-03 23:58:41&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:2.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:14.9,&#92;&quot;total_freight&#92;&quot;:7.78,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:22.68,&#92;&quot;max_installments&#92;&quot;:1.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:5,&#92;&quot;order_id&#92;&quot;:&#92;&quot;84eb86f5f4ba017cd1644c27f6140424&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;a4cf14fbb8f3f98e90b586ff7fc19c01&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2018-05-05 07:01:33&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:29.99,&#92;&quot;total_freight&#92;&quot;:19.04,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:49.03,&#92;&quot;max_installments&#92;&quot;:4.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:6,&#92;&quot;order_id&#92;&quot;:&#92;&quot;84fe96b51754d901f25f63d9613266b7&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;c1ae4b702d6d7d3e6c00c05712b70774&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2018-03-08 10:43:22&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:1.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:19.99,&#92;&quot;total_freight&#92;&quot;:12.79,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:32.78,&#92;&quot;max_installments&#92;&quot;:3.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:7,&#92;&quot;order_id&#92;&quot;:&#92;&quot;85201c947189183585ba83d60c572759&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;d062c2dc835c4d6c7d0151f09077fa40&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2018-03-03 19:55:16&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:1.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:107.0,&#92;&quot;total_freight&#92;&quot;:12.25,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:119.25,&#92;&quot;max_installments&#92;&quot;:4.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:8,&#92;&quot;order_id&#92;&quot;:&#92;&quot;853bcc471d6ed0eb620a497023eb9fa6&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;5255888d021de3e7ad01cbc8e47b256c&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2018-05-24 14:10:03&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:95.0,&#92;&quot;total_freight&#92;&quot;:43.25,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:138.25,&#92;&quot;max_installments&#92;&quot;:8.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0},{&#92;&quot;&#92;&quot;:9,&#92;&quot;order_id&#92;&quot;:&#92;&quot;854b1633927e30873792f06e568ed766&#92;&quot;,&#92;&quot;customer_id&#92;&quot;:&#92;&quot;4dd6d98ac5cadd43fde7a222269c90ad&#92;&quot;,&#92;&quot;order_purchase_timestamp&#92;&quot;:&#92;&quot;2017-08-02 01:07:28&#92;&quot;,&#92;&quot;target_is_late&#92;&quot;:0,&#92;&quot;approval_delay&#92;&quot;:0.0,&#92;&quot;n_items&#92;&quot;:1,&#92;&quot;total_price&#92;&quot;:169.5,&#92;&quot;total_freight&#92;&quot;:15.94,&#92;&quot;n_sellers&#92;&quot;:1,&#92;&quot;total_payment_value&#92;&quot;:185.44,&#92;&quot;max_installments&#92;&quot;:9.0,&#92;&quot;n_payment_methods&#92;&quot;:1.0}]&quot;' data-total-rows='96463' data-total-columns='12' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;order_id&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;customer_id&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;order_purchase_timestamp&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;target_is_late&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;approval_delay&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;n_items&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;total_price&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;total_freight&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;n_sellers&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;total_payment_value&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;max_installments&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;n_payment_methods&quot;,[&quot;number&quot;,&quot;float64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZNFe",
+      "code_hash": "40f6f3da041da874045cebace87e0fc6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "HNYM",
+      "code_hash": "0dd1cd409dc84546109bedb63295e358",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Fichier sauvegard\u00e9 sous : data/processed/orders_clean.csv\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}
